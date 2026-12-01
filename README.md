@@ -167,6 +167,7 @@ this hardware.
 
 ## Status and limitations
 
+- The MuJoCo example was verified on 1 December 2026 from a fresh clone in a clean virtual environment (macOS arm64, Python 3.11, mujoco 4.1.0, installed from `mujoco_example/requirements.txt`): the headless run and the `--record` run both pass. With the viewer (`mjpython mujoco_example/run.py --view`) it was run once and passed.
 - The ontology, Prolog files and C++ interface are research code written for
   ROS 1 and SWI-Prolog.
 - In the environment used to prepare the MuJoCo example, only the Python
