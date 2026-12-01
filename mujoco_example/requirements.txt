@@ -1,0 +1,6 @@
+mujoco>=3.2
+numpy
+rdflib
+robot_descriptions
+imageio
+imageio-ffmpeg
